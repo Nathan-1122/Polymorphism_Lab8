@@ -35,3 +35,4 @@ Java showed a compilation error because the required method was missing.
 
 6.
 Because Customer implements Printable, so the existing service can display it.
+ 
